@@ -1,0 +1,5 @@
+city_clean,total_orders,net_revenue,variable_cm,fixed_cost,final_cm,cm_per_order,cm_percentage,variable_cm_per_order,break_even_orders,extra_orders_needed
+Bengaluru,10070,1122497.14,467947.14,524400.0,-56452.86,-5.61,-5.03,46.47,11285.0,1215.0
+Gurugram,5239,575513.1,234978.1,524400.0,-289421.9,-55.24,-50.29,44.85,11692.0,6453.0
+Hyderabad,5061,567464.58,238499.58,524400.0,-285900.42,-56.49,-50.38,47.12,11128.0,6067.0
+Mumbai,8973,987727.13,404482.13,524400.0,-119917.87,-13.36,-12.14,45.08,11634.0,2661.0

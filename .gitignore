@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Local editor settings
+.vscode/
+
+# Sensitive information
+.env
+.env.*
+
+# Raw dataset
+data/raw/
+
+# Large generated files
+data/processed/orders_clean.csv
+data/processed/*.db
+
+# Temporary files
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
