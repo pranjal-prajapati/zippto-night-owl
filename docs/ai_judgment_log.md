@@ -33,3 +33,14 @@ This highlighted the importance of validating business definitions before accept
 ## 4. Key Learning
 
 Generative AI can accelerate analytical work, but its suggestions require verification, contextual understanding and independent judgment. The final conclusions must remain grounded in actual data and validated business logic.
+
+
+## Streamlit Dashboard Development
+
+- AI assisted with generating Python dashboard code, chart design, filter logic, debugging and deployment instructions.
+- The Streamlit dashboard was developed as an alternative to public Power BI publishing because organizational account access was unavailable.
+- Dashboard calculations were based on the existing analytical datasets.
+- I executed the code locally, checked KPI values against Power BI, captured screenshots and deployed the dashboard using Render.
+- AI assisted in resolving indentation errors and public dashboard theme issues.
+- Night repeat rate is limited to the full launch period for individual cities or all cities.
+- The deployed dashboard uses aggregated analytical data rather than individual customer records.

@@ -279,3 +279,44 @@ Unsupported questions receive a fallback response.
 The project combines data cleaning, exploratory analysis, SQL, financial modeling, experimentation and business intelligence to support an evidence-based decision on the future of Zippto's Night Owl service.
 
 The findings support a Hold and Optimize strategy focused on improving unit economics, reducing operational costs and implementing targeted city-level interventions before expanding the Night Owl service.
+
+## Live Interactive Dashboard
+
+[Open Live Streamlit Dashboard](https://zippto-night-owl-dashboard-ngul.onrender.com)
+
+The project includes a five-page interactive Streamlit dashboard deployed on Render.
+
+### Dashboard Pages
+
+1. Executive Overview
+2. Demand & Operations
+3. Unit Economics
+4. A/B Experiment
+5. A/B Segment Details
+
+The dashboard supports date, city, daypart and experiment group filters on the relevant pages. It uses aggregated analytical datasets.
+
+Night repeat rate is calculated for the full launch period and supports individual cities or all cities.
+
+### Run Dashboard Locally
+
+```bash
+pip install -r requirements.txt
+python -m streamlit run dashboard_app.py
+```
+
+### Live Dashboard Screenshots
+
+![Executive Overview](dashboard/screenshots/07_streamlit_executive_overview.png)
+
+![Demand and Operations](dashboard/screenshots/08_streamlit_demand_operations.png)
+
+![Unit Economics](dashboard/screenshots/09_streamlit_unit_economics.png)
+
+![AB Experiment](dashboard/screenshots/10_streamlit_ab_experiment.png)
+
+![AB Segment Details](dashboard/screenshots/11_streamlit_ab_segment_details.png)
+
+The original Power BI dashboard is also retained in the repository.
+
+Note: The free Render service may take some time to load after inactivity.
